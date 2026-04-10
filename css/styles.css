@@ -80,7 +80,7 @@ a {
 	border-radius: 10px;
 }
 
-/* Header + nav */
+/* ====== Header + nav ====== */
 .site-header {
 	width: 90%;
 	max-width: var(--max);
@@ -177,7 +177,7 @@ a {
 	color: var(--text);
 }
 
-/* Hero */
+/* ====== Hero ====== */
 .hero {
 	width: 95%;
 	max-width: var(--max);
@@ -226,7 +226,14 @@ a {
 	display: block;
 }
 
-/* Secciones */
+.team__image {
+	width: 100%;
+	border-radius: 12px;
+	margin-bottom: 1rem;
+	display: block;
+}
+
+/* ====== Secciones ====== */
 .main {
 	padding: 2rem 0 4.5rem;
 }
@@ -268,7 +275,7 @@ a {
 	color: rgba(0, 0, 0, 0.85);
 }
 
-/* Cards */
+/* ====== Componentes: Cards ====== */
 .card {
 	border: 1px solid var(--border);
 	border-radius: var(--radius);
@@ -370,7 +377,7 @@ a {
 	color: rgba(0, 0, 0, 0.85);
 }
 
-/* Botones (si NO usas los de Bootstrap) */
+/* ====== Componentes: Botones ====== */
 .btn {
 	display: inline-flex;
 	align-items: center;
