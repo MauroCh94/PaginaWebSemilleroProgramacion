@@ -271,21 +271,27 @@
                 </header>
 
                 <div class="gallery__grid">
-                    <a class="gallery__item" href="img/imagen1.jpg">
-                        <img src="img/imagen1.jpg" alt="Actividad del semillero" />
+                    <a class="gallery__item" href="img/grupo1.avif">
+                        <img src="img/grupo1.avif" alt="Reunión de equipo del semillero" />
+                    </a>
+                    <a class="gallery__item" href="img/grupo2.jpg">
+                        <img src="img/grupo2.jpg" alt="Sesión de trabajo colaborativo" />
+                    </a>
+                    <a class="gallery__item" href="img/grupo3.webp">
+                        <img src="img/grupo3.webp" alt="Presentación académica del proyecto" />
                     </a>
                     <a class="gallery__item" href="img/imagen1.jpg">
-                        <img src="img/imagen1.jpg" alt="Actividad del semillero" />
-                    </a>
-                    <a class="gallery__item" href="img/imagen1.jpg">
-                        <img src="img/imagen1.jpg" alt="Actividad del semillero" />
-                    </a>
-                    <a class="gallery__item" href="img/imagen1.jpg">
-                        <img src="img/imagen1.jpg" alt="Actividad del semillero" />
+                        <img src="img/imagen1.jpg" alt="Encuentro de investigadores del semillero" />
                     </a>
                 </div>
 
-              
+                <div class="lightbox" id="galeriaModal" aria-hidden="true" role="dialog" aria-label="Ampliar imagen de galería">
+                    <button class="lightbox__close" id="cerrarModal" aria-label="Cerrar vista ampliada">×</button>
+                    <div class="lightbox__content">
+                        <img class="lightbox__image" id="imagenModal" src="" alt="" />
+                        <p class="lightbox__caption" id="leyendaModal"></p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -297,7 +303,7 @@
                 </header>
 
                 <div class="grid grid--2">
-                    <form class="form" id="contactForm" novalidate>
+                    <form class="form" id="formularioContacto" novalidate>
                         <label>
                             <span>Nombre</span>
                             <input type="text" name="nombre" autocomplete="name" required />
@@ -311,7 +317,7 @@
                             <textarea name="mensaje" rows="5" required></textarea>
                         </label>
                         <button class="btn btn--primary" type="submit">Enviar</button>
-                        <p class="form__hint" id="formHint" role="status" aria-live="polite"></p>
+                        <p class="form__hint" id="pistaFormulario" role="status" aria-live="polite"></p>
                     </form>
 
                     <aside class="card contact__info" aria-label="Información del semillero">
@@ -334,7 +340,7 @@
 
     <footer class="footer">
         <div class="container footer__content">
-            <p>© <span id="year"></span> Semillero de Programación · Universidad de la Amazonia</p>
+            <p>© <span id="anio"></span> Semillero de Programación · Universidad de la Amazonia</p>
             <a href="#inicio">Volver arriba</a>
         </div>
     </footer>
